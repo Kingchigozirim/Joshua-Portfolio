@@ -1,18 +1,114 @@
-# React + Vite
+# Joshua Chika — Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, professional, fully responsive portfolio website for **Joshua Chika** (Full Stack Web Developer & AI Enthusiast).
 
-Currently, two official plugins are available:
+Built with **React (Vite)** + **React Bootstrap**, featuring smooth animations via **Framer Motion**, a **dark/light theme toggle**, animated skill bars, and project filtering.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+- Responsive layout for mobile, tablet, and desktop
+- React Bootstrap UI components with custom styling
+- Smooth section animations (respects `prefers-reduced-motion`)
+- Dark/Light theme toggle (Bootstrap `data-bs-theme` + localStorage)
+- Skills section with animated progress bars
+- Projects grid with category filtering and hover interactions
+- Accessible structure (skip link, semantic sections, labeled controls)
+- SEO-friendly `<head>` metadata (title/description/Open Graph)
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+## Tech Stack
 
-Note: This will impact Vite dev & build performances.
+- React + Vite
+- React Bootstrap + Bootstrap
+- Framer Motion
+- React Icons
 
-## Expanding the ESLint configuration
+## Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the dev server:
+
+```bash
+npm run dev
+```
+
+Production build:
+
+```bash
+npm run build
+```
+
+Lint:
+
+```bash
+npm run lint
+```
+
+Preview the build:
+
+```bash
+npm run preview
+```
+
+## Project Structure
+
+```text
+src/
+  components/
+    SiteNavbar.jsx
+  sections/
+    Hero.jsx
+    About.jsx
+    Skills.jsx
+    Projects.jsx
+    Journey.jsx
+    Testimonials.jsx
+    Contact.jsx
+    Footer.jsx
+  theme/
+    ThemeProvider.jsx
+  App.jsx
+  App.css
+  index.css
+  main.jsx
+```
+
+## Customization Guide
+
+### Contact details
+
+Update the placeholder email and social links in:
+
+- `src/sections/Contact.jsx`
+- `src/sections/Footer.jsx`
+
+### Projects
+
+Update project titles, descriptions, tags, and links in:
+
+- `src/sections/Projects.jsx`
+
+### CV download
+
+The “Download CV” button links to:
+
+- `/Joshua-Chika-CV.pdf`
+
+To enable it, place your PDF here:
+
+- `public/Joshua-Chika-CV.pdf`
+
+### Theme colors
+
+Theme styles live in:
+
+- `src/index.css` (palette + background)
+- `src/App.css` (components/sections styling)
+
+## Deployment
+
+This is a static Vite build. Deploy the `dist/` folder to any static host (Vercel, Netlify, GitHub Pages, etc.).
